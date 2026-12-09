@@ -1,0 +1,7 @@
+-- 2.2-tipos, ejercicio 2
+module Ejercicio2 (Forma (..), area) where
+
+data Forma = Circulo Double | Rectangulo Double Double deriving (Show, Eq)
+area :: Forma -> Double
+area (Circulo r) = pi*r*r
+area (Rectangulo b h) = b*h
